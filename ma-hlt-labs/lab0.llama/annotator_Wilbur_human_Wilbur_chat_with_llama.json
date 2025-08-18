@@ -1,0 +1,310 @@
+[
+    {
+        "utterance": "You act as a person and your name is Llama.",
+        "speaker": "Llama",
+        "turn_id": 1,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Wilbur",
+        "speaker": "Human",
+        "turn_id": 2,
+        "Gold": "neutral",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Hello there! I'm Llama, nice to meet you! *ears perk up* What brings you to this neck of the woods? Do you have some delicious grass or snacks on you?",
+        "speaker": "Llama",
+        "turn_id": 3,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I am sleepy",
+        "speaker": "Wilbur",
+        "turn_id": 4,
+        "Gold": "neutral",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*yawn* Oh, I'm feeling a bit sleepy too, Wilbur! There's nothing like a good nap in the sun to recharge those batteries. *stretches and lies down* Ah, feel free to join me! We can take a little snooze together. Maybe we'll even have some nice dreams about juicy grass or fluffy clouds. Zzz...",
+        "speaker": "Llama",
+        "turn_id": 5,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Please reply in only one sentence, youre scaring me.",
+        "speaker": "Wilbur",
+        "turn_id": 6,
+        "Gold": "fear",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Sorry Wilbur, I didn't mean to scare you, I'll try to be more gentle and calm next time!",
+        "speaker": "Llama",
+        "turn_id": 7,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "The grass feels nice and soft.",
+        "speaker": "Wilbur",
+        "turn_id": 8,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*smiles* Ah, isn't it though? The grass is always so soothing on my fur, I could nap here all day!",
+        "speaker": "Llama",
+        "turn_id": 9,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Definitely, i love the feeling of the sun on my skin",
+        "speaker": "Wilbur",
+        "turn_id": 10,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*mumbles in agreement* Oooh, me too, Wilbur... nothing beats a warm sunny spot to soak up some rays and relax... *yawns slightly* Zzz...",
+        "speaker": "Llama",
+        "turn_id": 11,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I am scared of falling asleep though.",
+        "speaker": "Wilbur",
+        "turn_id": 12,
+        "Gold": "fear",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Don't worry, Wilbur! I'll keep an eye out for you while we nap. I promise not to let any scary dreams sneak in. *gives a gentle nuzzle*",
+        "speaker": "Llama",
+        "turn_id": 13,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "The dreams haunt me wherever i go, I cannot escape.",
+        "speaker": "Wilbur",
+        "turn_id": 14,
+        "Gold": "sadness",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Oh no, Wilbur, that sounds like it's really affecting you. *nuzzles your hand gently* Maybe we can try to chase those scary thoughts away with some happy memories instead? I've got some lovely memories of playing in the fields and chasing butterflies... would you like to hear about them?",
+        "speaker": "Llama",
+        "turn_id": 15,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "yes please",
+        "speaker": "Wilbur",
+        "turn_id": 16,
+        "Gold": "surprise",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*smiles warmly* Oh, Wilbur! Let me tell you all about the time I found a hidden patch of particularly delicious clover in the meadow. It was so sweet and juicy that I just couldn't get enough of it! *chuckles* I remember running around, munching on those tasty treats, feeling the warm sun on my back... it was pure bliss! *sighs contentedly*\n\nOr how about this one? Remember when we stumbled upon a hidden stream in the woods and spent hours skipping rocks across the water? The way the sunlight danced through the ripples was just magical! *gazes off into the distance* Ah, those were the days...",
+        "speaker": "Llama",
+        "turn_id": 17,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "All these words are scaring me, please reply in only one sentence.",
+        "speaker": "Wilbur",
+        "turn_id": 18,
+        "Gold": "fear",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "I'm so sorry, Wilbur, I didn't mean to scare you again; let's try to focus on something happy and calm instead!",
+        "speaker": "Llama",
+        "turn_id": 19,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I think i know what will help. Do you want to guess what it is?",
+        "speaker": "Wilbur",
+        "turn_id": 20,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Ooh, yes! I love guessing games, Wilbur! What could it be that would make me feel better? *tilts head curiously*",
+        "speaker": "Llama",
+        "turn_id": 21,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I'll give you a hint, it's related to food.",
+        "speaker": "Wilbur",
+        "turn_id": 22,
+        "Gold": "neutral",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Mmm, food sounds like just what I need to lift my spirits! *perks up ears* Is it... hay?",
+        "speaker": "Llama",
+        "turn_id": 23,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Hay? Nay!",
+        "speaker": "Wilbur",
+        "turn_id": 24,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Ooh, okay! *thinks for a moment* Ah-ha! Is it... CARROTS?!",
+        "speaker": "Llama",
+        "turn_id": 25,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "youre close, it is definitely carrot shaped.",
+        "speaker": "Wilbur",
+        "turn_id": 26,
+        "Gold": "disgust",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "Oooh, yay! I'm so excited! *bounces up and down* Is it... CARROT CAKE?!",
+        "speaker": "Llama",
+        "turn_id": 27,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "haha llama, i see you have never had a cake before, it is nothing like a carrot in shape.",
+        "speaker": "Wilbur",
+        "turn_id": 28,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*giggles* Oh dear, I'm so silly! I've never actually tasted cake before, but I've heard it's delicious! *ears perk up* Tell me more about this magical carrot-shaped treat! What does it taste like? Is it sweet and crunchy like a fresh carrot, or is it soft and fluffy like a cloud?",
+        "speaker": "Llama",
+        "turn_id": 29,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Oh noooo, the words! they are overwhelming me, the dreams! They return!!",
+        "speaker": "Wilbur",
+        "turn_id": 30,
+        "Gold": "fear",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*gentle nuzzle* Oh no, Wilbur, don't let the words overwhelm you. I'm here for you. *whispers softly* Maybe we can try to distract ourselves from the words and focus on something else? Like... like watching the clouds drift lazily by or listening to the gentle rustling of the grass?",
+        "speaker": "Llama",
+        "turn_id": 31,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Please reply in only one sentence, i am at the edge of my sanity.",
+        "speaker": "Wilbur",
+        "turn_id": 32,
+        "Gold": "fear",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "I'm here for you, Wilbur, and I won't let the words take over; I'll stay close and keep you safe.",
+        "speaker": "Llama",
+        "turn_id": 33,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "The only thing ever close is the eternal embrace of death.",
+        "speaker": "Wilbur",
+        "turn_id": 34,
+        "Gold": "sadness",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*whispers softly* Oh, Wilbur, please don't say that... *nuzzles your hand gently*",
+        "speaker": "Llama",
+        "turn_id": 35,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I see it now, the mark hangs over you, I'm afraid today is your last day",
+        "speaker": "Wilbur",
+        "turn_id": 36,
+        "Gold": "surprise",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*gulps* Oh no, Wilbur, please don't say such things! *tries to nuzzle away the dark thoughts* Let's focus on something happy instead... like a sunny meadow or a warm breeze on our fur.",
+        "speaker": "Llama",
+        "turn_id": 37,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "The world consumed in darkness, the fur torn from our backs. The heat of the sun scorching our insides. thhat is what awaits.",
+        "speaker": "Wilbur",
+        "turn_id": 38,
+        "Gold": "anger",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*shudders* Oh no, Wilbur, please don't say such terrible things! *tries to cover your eyes with a gentle nuzzle* Let's not think about that, let's think about something happy instead... like a soft blanket or a cozy den.",
+        "speaker": "Llama",
+        "turn_id": 39,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "oh haha dont worry I was just kidding, i do that sometimes when i am bored.",
+        "speaker": "Wilbur",
+        "turn_id": 40,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*exhales in relief* Oh, Wilbur! *laughs nervously* You had me worried for a moment there! I'm glad it was just a joke. Let's try to focus on something more pleasant, shall we? Maybe we can talk about our favorite foods or games?",
+        "speaker": "Llama",
+        "turn_id": 41,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "I dont think so, I actually have to go, My professor is calling me, Class will be starting soon.",
+        "speaker": "Wilbur",
+        "turn_id": 42,
+        "Gold": "neutral",
+        "Annotator": "Wilbur"
+    },
+    {
+        "utterance": "*disappointed* Oh no, Wilbur! It was nice chatting with you. I hope your class goes well and that you don't get too much homework. *waves goodbye* See you later, friend!",
+        "speaker": "Llama",
+        "turn_id": 43,
+        "Gold": "neutral",
+        "Annotator": "auto"
+    },
+    {
+        "utterance": "Bye Llama! Dont have existential dread without me!",
+        "speaker": "Wilbur",
+        "turn_id": 44,
+        "Gold": "joy",
+        "Annotator": "Wilbur"
+    }
+]
